@@ -1,45 +1,6 @@
-# COVID-19 Image Classification using CNN
+# COVID-19 Image Classification Using CNN
 
-A Deep Learning project that classifies **Chest X-ray images** into **COVID-19** and **Normal** using a **Convolutional Neural Network (CNN)** built with TensorFlow and Keras.
-
-## Project Highlights
-
-- Binary image classification (COVID-19 vs Normal)
-- Built using CNN
-- Image preprocessing and normalization
-- Model training and evaluation
-- Predicts COVID-19 from Chest X-ray images
-
-## Tech Stack
-
-- Python
-- TensorFlow / Keras
-- NumPy
-- Pandas
-- Matplotlib
-- Google Colab
-
-## Project Structure
-
-```text
-Covid_19_Image_Classification/
-│── Covid_19_Image_Classification.ipynb
-│── README.md
-└── Dataset/
-```
-
-## Applications
-
-- COVID-19 Detection
-- Medical Image Classification
-- AI in Healthcare
-
-## Future Improvements
-
-- Data Augmentation
-- Transfer Learning (ResNet, EfficientNet)
-- Hyperparameter Tuning
-- Web App Deployment (Streamlit/Flask)
+This project focuses on developing a **Convolutional Neural Network (CNN)** to classify medical images into **COVID and Normal** categories. The dataset contains **251 RGB images** with a size of **128 × 128 pixels**. The images are preprocessed by normalizing pixel values from 0–255 to 0–1, and the dataset is divided into **70% training, 15% validation, and 15% testing** using stratified sampling. Two CNN models are developed and compared using convolutional layers, max-pooling layers, dense layers, and a sigmoid output layer. **Model 1** achieves **100% training accuracy and 97.37% validation accuracy**, with **100% COVID recall**, but its perfect training performance indicates possible overfitting. **Model 2** achieves **96% training accuracy, 97.37% validation accuracy, and 94.1% COVID recall**, showing better generalization with a simpler architecture. Based on the comparison, the **2-convolution-layer CNN is selected as the final model** because it maintains high validation performance while reducing complexity and overfitting risk. The project demonstrates that a simple CNN can effectively classify medical images even when working with a small dataset.
 
 ---
 
